@@ -43,6 +43,23 @@ A MERN-stack emergency response management platform designed to support emergenc
 - Node.js 18+
 - MongoDB 6+
 
+## Quick Start (Single Command)
+
+From the repository root:
+
+```bash
+npm run install:all
+cp server/.env.example server/.env
+```
+
+Configure `MONGO_URI` and `JWT_SECRET` in `server/.env`, then start both the backend and frontend together:
+
+```bash
+npm run dev
+```
+
+This runs both the Express server and the Vite client (`http://localhost:5173`) in one terminal.
+
 ## Installation
 
 ### Backend
